@@ -3,7 +3,7 @@ Welcome to the SIOToolKit wiki!
 this wiki is about to explain the function and usage of siotoolkit
 
 # what is siotoolkit
-siotoolkit is a wrapper for scaleio scli and allows for Managing SacleIO mdm´s from powershell
+siotoolkit is a wrapper for scaleio scli and allows for Managing  [ScaleIO] mdm´s from powershell
 the Goal of the toolkit is to allow native powershell funktions like pipelining, onject Output, error handling etc.
 
 ## cmdlet usage
