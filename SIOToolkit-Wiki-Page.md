@@ -9,11 +9,8 @@ the Goal of the toolkit is to allow native powershell funktions like pipelining,
 ## cmdlet usage
 siotoolkit uses different powershell verb´s
 
-_**Show**_ is used to query for objects without the Need for passing names or id´s
-
-_**get*_ is used to get detailed Information on objects by Name or id
-
-_**new**_ is used to create elements in ScaleIO
-
-_**remove**_ is used for deletion of objects
+_**Show**_ is used to query for objects without the Need for passing names or id´s  
+_**get**_ is used to get detailed Information on objects by Name or id  
+_**new**_ is used to create elements in ScaleIO  
+_**remove**_ is used for deletion of objects  
 
