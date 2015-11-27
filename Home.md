@@ -1,1 +1,1 @@
-Welcome to the SIOToolKit wiki!
+<a href="/storage/scaleio/index.htm"><img title="EMC ScaleIO: Software-defined, Scale-out SAN" src="http://www.emc.com/images/infographics/infographic-scaleio-700px.png" />EMC ScaleIO: Software-defined, Scale-out SAN</a>
